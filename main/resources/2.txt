@@ -1,0 +1,11 @@
+Programming is the process of creating computer programs.
+A program consists of instructions that tell a computer what to do.
+
+Object oriented programming is based on classes and objects.
+Inheritance allows one class to reuse properties and methods of another class.
+
+Polymorphism enables objects of different types to be processed through a common interface.
+Encapsulation protects data from unintended access.
+
+Java is one of the most widely used programming languages.
+The Java platform provides powerful tools for software development.
