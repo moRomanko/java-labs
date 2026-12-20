@@ -1,0 +1,4 @@
+3
+en-US;12.5
+ru-RU;abc
+de-DE;25,75
